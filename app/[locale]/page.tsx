@@ -14,9 +14,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
   return (
     <>
       <div className="hero">
-        <div className="ph has" data-label="Kampagnenfoto"><img src="/ig/Dg1sLCXN8vC.jpg" alt="" /></div>
+        <div className="hero-logo-panel"><img src="/logo-800.png" alt="LIVA Boutique" width={520} height={520} /></div>
         <div className="hero-text">
-          <img className="hero-logo" src="/logo-800.png" alt="LIVA Boutique" width={180} height={180} />
           <span className="script">{t.hero.hello}</span>
           <h1>{t.hero.title1}<br />{t.hero.title2} <em>{t.hero.city}</em></h1>
           <span className="orn" />
