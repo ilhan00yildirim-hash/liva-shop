@@ -1,0 +1,7 @@
+{
+  "name": "liva-shop",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": { "next": "16.5.1", "react": "latest", "react-dom": "latest", "stripe": "23.3.0" },
+  "devDependencies": { "typescript": "latest", "@types/react": "latest", "@types/node": "latest" }
+}
