@@ -13,6 +13,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
   const wa = WHATSAPP ? `https://wa.me/${WHATSAPP}` : "https://www.instagram.com/livaboutiquevienna/";
   return (
     <>
+      <div className="sale sale-top"><span className="script">{t.sale.script}</span><h2>{t.sale.title}</h2><p>{t.sale.sub}</p></div>
+
       <div className="hero">
         <div className="hero-logo-panel"><img src="/logo-800.png" alt="LIVA Boutique" width={520} height={520} /></div>
         <div className="hero-text">
@@ -28,8 +30,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       </div>
 
       <div className="usp wrap">{t.usp.map(([b, s]) => <div key={b}><b>{b}</b>{s}</div>)}</div>
-
-      <div className="sale"><span className="script">{t.sale.script}</span><h2>{t.sale.title}</h2><p>{t.sale.sub}</p></div>
 
       <section><div className="wrap">
         <div className="head"><h2>{t.newIn}</h2><Link className="link" href={L("/shop")}>{t.all}</Link></div>

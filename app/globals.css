@@ -219,3 +219,11 @@ a,a:visited{color:inherit}
 .hero-logo-panel{min-height:640px;display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,#3f9da3 0%,#2f858b 45%,#1f6468 100%);padding:40px}
 .hero-logo-panel img{width:min(520px,80%);height:auto;border-radius:50%;box-shadow:0 0 0 1px rgba(212,176,106,.6),0 24px 60px rgba(0,0,0,.28)}
 @media (max-width:820px){.hero-logo-panel{min-height:0;padding:40px 20px;order:-1}.hero-logo-panel img{width:min(300px,78%)}}
+.sale-top{padding:22px 20px;border-top:0}
+.sale-top .script{font-size:30px;display:inline;margin:0 14px 0 0;vertical-align:middle}
+.sale-top h2{display:inline;font-size:40px;vertical-align:middle}
+.sale-top p{margin-top:4px}
+@media (max-width:820px){.sale-top .script{display:block;font-size:26px;margin:0 0 2px}.sale-top h2{font-size:32px}}
+.sale.sale-top{background:linear-gradient(120deg,#6d1222,#8E1B2C 45%,#a32a3a);border-bottom:2px solid var(--gold)}
+.sale-top .script{color:#F3D9A4}
+.sale-top h2{color:#fff;font-style:normal;font-weight:600}
